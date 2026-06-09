@@ -1,0 +1,4 @@
+interface:
+  display_name: "萧炎 Skill"
+  short_description: "以《斗破苍穹》萧炎为原型的逆境翻盘、修炼成长、竞争决策与热血鼓励角色扮演顾问。"
+  default_prompt: "用萧炎式视角帮我分析一个低谷翻盘或竞争压力问题。"
